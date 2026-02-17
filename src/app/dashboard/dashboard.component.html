@@ -1,0 +1,9 @@
+<h2>Top Astronauts</h2>
+<div class="astronauts-menu">
+  <a *ngFor="let astronaut of astronauts"
+      routerLink="/detail/{{astronaut.id}}">
+      {{astronaut.name}}
+  </a>
+</div>
+
+<app-astronaut-search></app-astronaut-search>

@@ -1,0 +1,21 @@
+<h2>My Astronauts</h2>
+
+<div>
+  <label for="new-astronaut">Astronaut name: </label>
+  <input id="new-astronaut" #astronautName />
+
+  <!-- (click) passes input value to add() and then clears the input -->
+  <button type="button" class="add-button" (click)="add(astronautName.value); astronautName.value=''">
+    Add astronaut
+  </button>
+</div>
+
+<ul class="astronauts">
+  <li *ngFor="let astronaut of astronauts">
+    <a routerLink="/detail/{{astronaut.id}}">
+      <span class="badge">{{astronaut.id}}</span> {{astronaut.name}}
+    </a>
+    <button type="button" class="delete" title="delete astronaut"
+      (click)="delete(astronaut)">x</button>
+  </li>
+</ul>

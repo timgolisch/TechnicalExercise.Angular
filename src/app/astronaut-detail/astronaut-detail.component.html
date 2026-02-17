@@ -1,0 +1,10 @@
+<div *ngIf="astronaut">
+  <h2>{{astronaut.name | uppercase}} Details</h2>
+  <div><span>id: </span>{{astronaut.id}}</div>
+  <div>
+    <label for="astronaut-name">Astronaut name: </label>
+    <input id="astronaut-name" [(ngModel)]="astronaut.name" placeholder="Astronaut name"/>
+  </div>
+  <button type="button" (click)="goBack()">go back</button>
+  <button type="button" (click)="save()">save</button>
+</div>

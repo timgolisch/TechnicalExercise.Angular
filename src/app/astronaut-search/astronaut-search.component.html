@@ -1,0 +1,12 @@
+<div id="search-component">
+  <label for="search-box">Astronaut Search</label>
+  <input #searchBox id="search-box" (input)="search(searchBox.value)" />
+
+  <ul class="search-result">
+    <li *ngFor="let astronaut of astronauts$ | async" >
+      <a routerLink="/detail/{{astronaut.id}}">
+        {{astronaut.name}}
+      </a>
+    </li>
+  </ul>
+</div>
