@@ -1,4 +1,4 @@
-import { Astronaut } from './astronaut';
+import { Astronaut } from '../models/astronaut';
 
 export const ASTRONAUTS: Astronaut[] = [
     { id: 12, name: 'Buzz Lightyear' },

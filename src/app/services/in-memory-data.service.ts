@@ -1,6 +1,6 @@
 import { Injectable } from '@angular/core';
 import { InMemoryDbService } from 'angular-in-memory-web-api';
-import { Astronaut } from './astronaut';
+import { Astronaut } from '../models/astronaut';
 
 @Injectable({
   providedIn: 'root',

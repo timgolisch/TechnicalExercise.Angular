@@ -2,8 +2,8 @@ import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { Location } from '@angular/common';
 
-import { Astronaut } from '../astronaut';
-import { AstronautService } from '../astronaut.service';
+import { Astronaut } from '../models/astronaut';
+import { AstronautService } from '../services/astronaut.service';
 
 @Component({
   selector: 'app-astronaut-detail',
