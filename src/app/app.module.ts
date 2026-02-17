@@ -10,6 +10,7 @@ import { AppRoutingModule } from './app-routing.module';
 
 import { AppComponent } from './app.component';
 import { DashboardComponent } from './dashboard/dashboard.component';
+import { DutiesComponent } from './duties/duties.component';
 import { AstronautDetailComponent } from './astronaut-detail/astronaut-detail.component';
 import { AstronautsComponent } from './astronauts/astronaut.component';
 import { AstronautSearchComponent } from './astronaut-search/astronaut-search.component';
@@ -32,6 +33,7 @@ import { MessagesComponent } from './messages/messages.component';
   declarations: [
     AppComponent,
     DashboardComponent,
+    DutiesComponent,
     AstronautsComponent,
     AstronautDetailComponent,
     MessagesComponent,

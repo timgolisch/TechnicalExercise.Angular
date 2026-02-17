@@ -1,0 +1,9 @@
+<h2>Astronaut Duties</h2>
+
+<ul class="astronauts">
+  <li *ngFor="let astronaut of astronauts">
+    <a routerLink="/detail/{{astronaut.id}}">
+      <span class="badge">{{astronaut.name}}</span>
+    </a>
+  </li>
+</ul>
